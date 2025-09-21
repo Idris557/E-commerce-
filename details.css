@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+.line {
+    width: 90%;
+    height: 1px;
+    border-radius: 2px;
+    background-color: grey;
+    margin: 3rem 5%;
+}
+i {
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+/* Homepage styling */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header nav {
+    flex: 1;
+    text-align: center;
+    margin-right: 60px;
+}
+.logo a {
+    text-decoration: none;
+}
+.logo img {
+    margin: 20px 30px;
+    width: 10vw;
+    height: 36px;
+    object-fit: cover;
+    transition: 1s ease-out;
+    cursor: pointer;
+}
+.logo img:hover {
+    width: 13vw;
+}
+
+/* Product Details*/
+
+.product-img img {
+    display: block;
+    object-fit: cover;
+    width: 100vw;
+    height: 30vh;
+    border-radius: 5px;
+}
+.product-details-text {
+    margin: 20px 10px;
+}
+.product-name {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.product-name h1 {
+    font-size: 2rem;
+}
+.product-name p {
+    font-size: 1rem;
+    font-weight: bold;
+}
+.product-rating i {
+    margin-top: 6px;
+    color: gold;
+    font-size: 1.2rem;
+}
+.product-quantity {
+    margin: 5px 5px;
+    display: flex;
+    flex-direction: column;
+}
+.product-quantity label {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: -10px;
+}
+.product-quantity input {
+    width: 15vw;
+    height: 3vh;
+    outline: none;
+    border: 1px solid black;
+    padding-left: 20px;
+}
+/* Cart Button*/
+
+.cart-btn {
+    margin: 30px 40px;
+}
+.cart-btn a {
+    display: block;
+    width: 80vw;
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+    background-color: #ffb726;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    border: 1px solid #ffb726;
+    border-radius: 10px;
+    transition: 0.5s ease-in-out;
+    cursor: pointer;
+}
+.cart-btn a:hover {
+    box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Product Description*/
+.product-description {
+    margin: 20px 10px;
+}
+.product-description h1 {
+    font-size: 1.8rem;
+    line-height: 3rem;
+}
+
+/*Review Section*/
+.review-col {
+    margin: 30px 5vw;
+}
+.review-col h2 {
+    text-align: center;
+    font-size: 1.5rem;
+}
+.review-row {
+    overflow-x: scroll;
+}
+.review-box {
+    width: 90vw;
+    height: 20vh;
+    background-color: #ececec;
+    box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+    margin: 20px 0px;
+    padding: 20px;
+}
+.review-box .img {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 0.5rem;
+}
+.img img {
+    width: 36px;
+    height: 36px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+.review-box .product-rating i {
+    font-size: 0.8rem;
+    margin-bottom: 1rem;
+}
+
+/* Footer section*/
+.contact {
+    margin-top: 15px;
+    padding-left: 18px;
+    background-color: #ffb726;
+}
+.contact .text h1 {
+    padding: 20px 20px 8px;
+}
+.contact .text p {
+    padding: 5px 20px;
+}
+.contact-address {
+    border-radius: 10px;
+    width: 90%;
+    padding: 10px 10px;
+    box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+.contact-address .contact-text {
+    margin: 15px 0px;
+    display: flex;
+    align-items: center;
+}
+.contact-address .contact-text span {
+    font-weight: bold;
+}
+.contact form {
+    margin-top: 15px;
+}
+.contact form span {
+    display: flex;
+    align-items: center;
+}
+.contact form label {
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+.contact form input {
+    width: 75%;
+    height: 45px;
+    outline: none;
+    border: 1px solid #fff;
+    margin: 10px 0px;
+    padding: 10px;
+    border-top-left-radius: 12px;
+    display: inline-block;
+}
+.contact form button {
+    right: 10%;
+    position: absolute;
+    height: 45px;
+    width: 20%;
+    outline: none;
+    border: 1px solid darkblue;
+    background-color: darkblue;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+}
+.social-media h2 {
+    margin: 20px 0px 10px;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+.social-media a {
+    text-decoration: none;
+    gap: 2rem;
+}
+.social-media i {
+    font-size: 1.8rem;
+}
+.social-media .x i {
+    color: black;
+}
+.social-media .fb i {
+    color: blue;
+}
+.social-media .ig i {
+    background: linear-gradient(
+        45deg,
+        #feda75,
+        #fa7e1e,
+        #d62976,
+        #962fbf,
+        #4f5bd5
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+.footer-text {
+    padding: 20px 0px 10px;
+    text-align: center;
+    line-height: 0.8rem;
+}
+.footer-text h3 {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.footer-text span {
+    color: red;
+}

@@ -1,0 +1,506 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+/* Homepage styling */
+.header img {
+    width: 36px;
+    height: 36px;
+    object-fit: cover;
+    border-radius: 18px;
+    vertical-align: middle;
+}
+header {
+    background: url("bg.jpg") no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 30vh;
+}
+i {
+    justify-self: center;
+    color: #fff;
+    font-size: 1.5rem;
+    flex-direction: center;
+    z-index: 99;
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo a {
+    text-decoration: none;
+}
+.logo img {
+    margin: 20px 30px;
+    width: 10vw;
+    transition: 1s ease-out;
+    cursor: pointer;
+}
+.logo img:hover {
+    width: 13vw;
+}
+nav {
+    margin: 15px;
+}
+nav ul li {
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    background-color: transparent;
+    box-shadow: 4px 3px 10px rgba(0, 0, 0, 0.4);
+    margin-right: 12px;
+    padding: 12px 6px;
+    border-radius: 50%;
+    transition: 1s ease-in-out;
+    cursor: pointer;
+}
+nav ul li a:hover {
+    box-shadow: 1px 2px 5px rgba(255, 183, 38, 1);
+}
+nav ul li p {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+/* Welcome Text */
+.welcome-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 30px;
+    color: #fff;
+}
+.welcome-text h2 {
+    font-size: 1.6rem;
+    line-height: 2.5rem;
+}
+.welcome-text h2 span {
+    color: #ffb726;
+}
+.welcome-text a {
+    text-decoration: none;
+    border: 1px solid #ffb726;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    background-color: transparent;
+    padding: 6px;
+    margin-top: 15px;
+    transition: 1s ease;
+    cursor: pointer;
+}
+.welcome-text a:hover {
+    background-color: #ffb726;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+}
+/* Product Categories */
+section h1 {
+    margin: 20px 30px 10px;
+    font-size: 2rem;
+}
+section h1 span {
+    color: #ffb726;
+}
+.product-category {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    overflow-x: scroll;
+    gap: 2.5rem;
+    padding: 10px 20px 0px 20px;
+}
+.category {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.category img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    background-color: #ffb726;
+    padding: 5px 10px;
+    border-radius: 30px;
+    transition: 0.5s ease-in-out;
+}
+.category p {
+    text-align: center;
+    font-size: 1rem;
+}
+.category img:hover {
+    width: 66px;
+    height: 66px;
+    object-fit: contain;
+    border-radius: 33px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.4);
+}
+/* Hot Products Section */
+.hot-products {
+    margin-top: 30px;
+}
+.product-layout {
+    margin-top: 10px;
+    margin-left: 10px;
+    display: flex;
+    gap: 2rem;
+    overflow-x: scroll;
+}
+.product-name {
+    background-color: transparent;
+    border: 1px solid #ffb726;
+    border-radius: 5px;
+    margin: 10px;
+    padding: 35px 60px 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    transition: 0.8s ease-out;
+}
+.product-name:hover {
+    background: linear-gradient(to bottom, #ffb726, #ffb726, #fff);
+    padding: 37px 62px 42px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.5);
+    border: 1px solid #ffb726;
+}
+.product-name img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+.product-name h2 {
+    text-align: center;
+    margin-top: 10px;
+    width: 200px;
+}
+.product-name p {
+    line-height: 2rem;
+}
+.product-name a {
+    background-color: #ffb726;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 6px;
+    text-decoration: none;
+    border: 1px solid #ffb726;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: 1s ease-in-out;
+}
+.product-name a:hover {
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+.product-name a i {
+    font-size: 0.9rem;
+}
+
+/* NexaMart Specials */
+
+.product-specials h1 {
+    margin: 20px 30px 15px;
+    font-size: 2rem;
+}
+.product-specials h1 span {
+    color: #ffb726;
+}
+.special {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.special img {
+    width: 95%;
+    border-radius: 10px;
+}
+.special-text {
+    position: absolute;
+    text-align: center;
+}
+.special-text p {
+    background: linear-gradient(to right, #fff, #ffb726);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 2rem;
+    font-weight: bold;
+    display: block;
+    line-height: 4rem;
+}
+.special-text a {
+    text-decoration: none;
+    border: 1px solid #ffb726;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    background-color: #ffb726;
+    padding: 6px;
+    transition: 1s ease;
+    cursor: pointer;
+}
+.special-text a:hover {
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Footer section*/
+.contact {
+    margin-top: 15px;
+    padding-left: 18px;
+    background-color: #ffb726;
+}
+.contact .text h1 {
+    padding: 20px 20px 8px;
+}
+.contact .text p {
+    padding: 5px 20px;
+}
+.contact-address {
+    overflow-x: hidden;
+    border-radius: 10px;
+    width: 90vw;
+    padding: 10px 10px;
+    box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+.contact-address .contact-text {
+    margin: 15px 0px;
+    display: flex;
+    align-items: center;
+}
+.contact-address .contact-text span {
+    font-weight: bold;
+}
+.contact form {
+    margin-top: 15px;
+}
+.contact form span {
+    display: flex;
+    align-items: center;
+}
+.contact form label {
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+.contact form input {
+    width: 75%;
+    height: 45px;
+    outline: none;
+    border: 1px solid #fff;
+    margin: 10px 0px;
+    padding: 10px;
+    border-top-left-radius: 12px;
+    display: inline-block;
+}
+.contact form button {
+    right: 10%;
+    position: absolute;
+    height: 45px;
+    width: 20%;
+    outline: none;
+    border: 1px solid darkblue;
+    background-color: darkblue;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+}
+.social-media h2 {
+    margin: 20px 0px 10px;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+.social-media a {
+    text-decoration: none;
+    gap: 2rem;
+}
+.social-media i {
+    font-size: 1.8rem;
+}
+.social-media .x i {
+    color: black;
+}
+.social-media .fb i {
+    color: blue;
+}
+.social-media .ig i {
+    background: linear-gradient(
+        45deg,
+        #feda75,
+        #fa7e1e,
+        #d62976,
+        #962fbf,
+        #4f5bd5
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+.footer-text {
+    padding: 20px 0px 10px;
+    text-align: center;
+    line-height: 0.8rem;
+}
+.footer-text h3 {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.footer-text span {
+    color: red;
+}
+
+/* Search Page */
+.search-page form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.search-page input {
+    width: 80%;
+    height: 40px;
+    margin-top: 2vh;
+    font-size: 1rem;
+    outline: none;
+    padding: 10px;
+}
+.search-page input[type="search"]::-webkit-search-cancel-button {
+    font-size: 2.5rem;
+}
+.search-page .line {
+    justify-self: center;
+    width: 80%;
+    height: 1px;
+    background-color: grey;
+    border-radius: 1px;
+}
+.recent-search {
+    margin: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+}
+.recent-search p {
+    color: grey;
+    font-size: 0.9rem;
+}
+.recent-search i {
+    color: black;
+    font-size: 1rem;
+    margin-bottom: 3px;
+}
+.recent-search-text {
+    margin: 20px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.recent-search-text p {
+    font-size: 1rem;
+    color: #252525k;
+}
+.recent-search-text i {
+    margin-right: 10px;
+    position: relative;
+    color: black;
+    font-size: 0.8rem;
+}
+
+/* Form Login/Register */
+
+.login-page {
+    background-color: #fff;
+    max-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.login-page form {
+    flex-direction: center;
+    background-color: #ffb726;
+    margin-top: 10vh;
+    width: 90%;
+    padding: 4rem 2rem;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.5);
+}
+.login-form h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    padding-bottom: 10px;
+    color: #ffff;
+    font-weight: bold;
+}
+.login-page .input-form {
+    position: block;
+}
+.login-page .input-form input {
+    width: 100%;
+    height: 50px;
+    margin: 10px 0px;
+    padding-left: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    outline: none;
+}
+.login-page .checkbox {
+    display: flex;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+.login-page .checkbox p {
+    color: #ffff;
+    position: inline-block;
+    margin-left: 5px;
+}
+.login-btn {
+    position: block;
+}
+.login-btn button {
+    width: 100%;
+    height: 50px;
+    color: #000;
+    margin: 10px 0px;
+    border-radius: 25px;
+    transition: 0.2 ease;
+    border: none;
+    cursor: pointer;
+}
+.login-btn button:hover {
+    color: #fff;
+    background-color: transparent;
+    box-shadow: 3px 4px 10px rgba(0, 0, 0, 0.4);
+}
+.login-btn a {
+    text-decoration: none;
+    color: #fff;
+}
+/** Sign up Menu **/
+.login-page section {
+    width: 90%;
+    margin-top: 20px;
+    padding: 3rem;
+    color: #fff;
+    text-align: center;
+    background-color: #ffb726;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    line-height: 30px;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.5);
+}
+.login-page section a {
+    text-decoration: none;
+    font-size: 24px;
+    color: #fff;
+    font-weight: bold;
+    outline: none;
+}

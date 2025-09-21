@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <link rel="stylesheet" href="cart.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+        <title>NexaMart/My Cart</title>
+    </head>
+    <body>
+        <!--- Header Section --->
+
+        <header class="header">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="logo.jpg" alt="" />
+                </a>
+            </div>
+            <nav>
+                <h2>Cart</h2>
+            </nav>
+        </header>
+
+        <!--- Product Checkout ---->
+        <div class="product-checkout">
+            <div class="product-img">
+                <img src="p5.jpg" alt="" />
+                <div class="product-checkout-text">
+                    <h2>Samsung s21 ultra</h2>
+                    <p>QTY: 1</p>
+                    <span><b>$503.00</b></span>
+                </div>
+            </div>
+            <div class="product-img">
+                <img src="p2.jpg" alt="" />
+                <div class="product-checkout-text">
+                    <h2>Dell Laptop</h2>
+                    <p>QTY: 1</p>
+                    <span><b>$250.00</b></span>
+                </div>
+            </div>
+            <div class="product-img">
+                <img src="p1.jpg" alt="" />
+                <div class="product-checkout-text">
+                    <h2>Nike Sneakers</h2>
+                    <p>QTY: 2</p>
+                    <span><b>$24.00</b></span>
+                </div>
+            </div>
+            <div class="sub-total">
+                <p>Sub total</p>
+                <span>$777.00</span>
+            </div>
+        </div>
+
+        <!--- Cart Checkout --->
+        <div class="checkout-btn">
+            <button>Checkout <i class="fa-solid fa-bag-shopping"></i></button>
+        </div>
+        <div class="line"></div>
+        <div class="alt-payment">
+            <img src="paypal.jpg" alt="" />
+            <img src="payoneer.jpg" alt="" />
+            <img src="gpay.jpg" alt="" />
+            <img src="debitcard.jpg" alt="" />
+        </div>
+
+        <!--- Footer Section --->
+        <div class="contact">
+            <div class="text">
+                <h1>GET IN TOUCH</h1>
+                <p>Need help with your order? Reach out to us.</p>
+            </div>
+            <div class="contact-address">
+                <div class="contact-text">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p>
+                        <span>Address: </span>15B, Harvey Valley, Ikeja, Lagos.
+                    </p>
+                </div>
+                <div class="contact-text">
+                    <i class="fa-solid fa-envelope"></i>
+                    <p><span>Email: </span>nexamart@gmail.com</p>
+                </div>
+                <div class="contact-text">
+                    <i class="fa-solid fa-phone"></i>
+                    <p><span>Tel No: </span>08135822474, 080885341276</p>
+                </div>
+            </div>
+
+            <form action="submit" method="POST">
+                <label for="email" name="email">Newsletter</label> <br />
+                <span>
+                    <input
+                        type="email"
+                        placeholder="Enter your email"
+                        required
+                    />
+                    <button type="submit">Subscribe</button></span
+                >
+            </form>
+
+            <div class="social-media">
+                <h2>Follow us on:</h2>
+                <a class="x" href="#"><i class="fa-brands fa-x"></i></a>
+                <a class="fb" href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a class="ig" href="#"
+                    ><i class="fa-brands fa-instagram"></i
+                ></a>
+            </div>
+            <div class="footer-text">
+                <p>&copy;2025 NexaMart, All Rights Reserved.</p>
+                <br />
+                <h3>Made with <span>&hearts;</span> by Idris Dev.</h3>
+            </div>
+        </div>
+    </body>
+</html>
